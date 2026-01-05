@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+
+# VM files (don't commit large VM images)
+*.vdi
+*.vmdk
+*.vbox
+*.ovf
+*.ova
+
+# Sensitive data
+*.pcap
+*.log
+secrets/
+credentials/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
